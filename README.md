@@ -1,7 +1,8 @@
 # RikyLab
 
 La pagina di **rikylab.it** e **www.rikylab.it**: chi siamo («laboratorio di
-idee»), le idee - FamilyDashboard, la casa su uno schermo, SecurityDashboard,
+idee»), le idee - FamilyDashboard, la casa su uno schermo, KitchenApp, le ricette
+di casa sempre sotto mano (dal 15 novembre 2026), SecurityDashboard,
 la casa che si guarda da sola, ServerDashboard, le macchine di casa sotto
 controllo (tutte e due dal 9 novembre 2026, raccontate in generale: niente
 particolari su come e' protetta la casa), e BuildingDashboard, il condominio in tasca (dal 26 ottobre 2026) - e il contatto info@rikylab.it.

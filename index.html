@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RikyLab · Laboratorio di idee</title>
-<meta name="description" content="RikyLab è un laboratorio di idee: piccoli progetti da usare nella vita di tutti i giorni. FamilyDashboard, la casa su uno schermo, SecurityDashboard, la casa che si guarda da sola, ServerDashboard, le macchine di casa sotto controllo, e BuildingDashboard, il condominio in tasca.">
+<meta name="description" content="RikyLab è un laboratorio di idee: piccoli progetti da usare nella vita di tutti i giorni. FamilyDashboard, la casa su uno schermo, KitchenApp, le ricette di casa sempre sotto mano, SecurityDashboard, la casa che si guarda da sola, ServerDashboard, le macchine di casa sotto controllo, e BuildingDashboard, il condominio in tasca.">
 <meta name="theme-color" content="#07090d">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2307090d'/%3E%3Crect x='6' y='9' width='8' height='8' rx='1.5' fill='%231E88E5'/%3E%3Crect x='6' y='19' width='8' height='8' rx='1.5' fill='%23D81B60'/%3E%3Crect x='16' y='9' width='8' height='8' rx='1.5' fill='%238E24AA'/%3E%3Crect x='16' y='19' width='8' height='8' rx='1.5' fill='%23F4511E'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -193,6 +193,23 @@
   .telefono .riga { height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .18); }
   .telefono .riga.corta { width: 55%; }
 
+  /* KitchenApp (15 novembre 2026): lo stesso telefono, con la pentola di
+     famiglia in testa, le dosi, il passo di adesso e la spesa da spuntare. */
+  .telefono.cucina { grid-template-rows: auto auto auto auto 1fr; }
+  .telefono.cucina .testa svg { width: 20px; height: 23px; }
+  .telefono .porzioni { display: flex; align-items: center; gap: 8px; }
+  .telefono .porzioni i { width: 16px; height: 16px; border-radius: 50%; border: 1.5px solid var(--accento); }
+  .telefono .porzioni b { width: 14px; height: 8px; border-radius: 2px; background: rgba(255, 255, 255, .55); }
+  .telefono .dose { width: 22px; height: 6px; flex: none; border-radius: 3px; background: var(--verde); }
+  .telefono .passo { border-color: var(--verde); }
+  .telefono .spunta { display: grid; gap: 7px; align-content: end; }
+  .telefono .spunta span { display: flex; align-items: center; gap: 7px; }
+  .telefono .spunta i { width: 10px; height: 10px; flex: none; border-radius: 3px; border: 1.5px solid rgba(255, 255, 255, .4); }
+  .telefono .spunta .preso i { background: var(--verde); border-color: var(--verde); }
+  .telefono .spunta .riga { flex: 1; }
+  .telefono .spunta .riga.corta { flex: 0 0 50%; }
+  .telefono .spunta .preso .riga { opacity: .4; }
+
   /* ---------- contatti ---------- */
   .contatti { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 22px; }
   .contatto {
@@ -297,6 +314,48 @@
             <div class="box"><span class="riga"></span><span class="riga corta"></span><span class="riga"></span></div>
             <div class="box"><div class="barra"><i style="--c: var(--verde)"></i><i style="--c: var(--verde)"></i><i style="--c: var(--giallo)"></i><i style="--c: #E45C6B"></i><i style="--c: var(--giallo)"></i><i style="--c: var(--verde)"></i><i style="--c: var(--verde)"></i><i style="--c: var(--giallo)"></i></div><span class="riga corta"></span></div>
             <div class="box"><div class="anelli"><i style="--c: var(--blu)"></i><i style="--c: var(--rosa)"></i></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="progetto secondo">
+        <div>
+          <h3>Kitchen<b>App</b></h3>
+          <p class="ruolo">Le ricette di casa, sempre sotto mano</p>
+          <p>Le ricette di famiglia in un posto solo: scritte a mano o fotografate dal vecchio quaderno,
+            lette da sole e ricontrollate prima di salvarle. Le dosi si ricalcolano per quanti si è a tavola.</p>
+          <p>Mentre si cucina, la ricetta compare in grande sullo schermo di casa: gli ingredienti con le dosi
+            giuste e il passo di adesso, che si manda avanti dal telefono. Niente più telefono da riaccendere
+            con le mani in pasta.</p>
+          <ul class="elenco">
+            <li style="--c: var(--verde)">Il menu della settimana, che compare anche sullo schermo di casa</li>
+            <li style="--c: var(--giallo)">La lista della spesa in comune, per reparto, da spuntare in due</li>
+            <li style="--c: var(--blu)">Gli ingredienti del menu nella lista con un tocco</li>
+          </ul>
+        </div>
+        <div class="telefono cucina" role="img" aria-label="Disegno di KitchenApp su un telefono: la pentola, le porzioni, le dosi, il passo di adesso e la spesa da spuntare">
+          <div class="testa">
+            <svg viewBox="0 0 24 27" aria-hidden="true">
+              <path d="M9 4.4c-1.3-1 1.3-2 0-3.4M15 4.4c-1.3-1 1.3-2 0-3.4M10.6 6.4h2.8M2.6 9.8Q12 6.8 21.4 9.8M4 11.6V23.4q0 2.4 2.4 2.4h11.2q2.4 0 2.4-2.4V11.6M4 13.6H1.4M20 13.6h2.6" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="6.3" y="12.6" width="5" height="5" rx=".9" fill="#1E88E5"/><rect x="12.7" y="12.6" width="5" height="5" rx=".9" fill="#8E24AA"/>
+              <rect x="6.3" y="19" width="5" height="5" rx=".9" fill="#D81B60"/><rect x="12.7" y="19" width="5" height="5" rx=".9" fill="#F4511E"/>
+            </svg>
+            <span><span class="riga"></span><span class="riga corta"></span></span>
+          </div>
+          <div class="riquadro"><span class="porzioni"><i></i><b></b><i></i></span></div>
+          <div class="riquadro">
+            <span class="dato"><i class="dose"></i><span class="riga"></span></span>
+            <span class="dato"><i class="dose"></i><span class="riga corta"></span></span>
+            <span class="dato"><i class="dose"></i><span class="riga"></span></span>
+          </div>
+          <div class="riquadro passo"><span class="riga"></span><span class="riga"></span><span class="riga corta"></span></div>
+          <div class="riquadro spunta">
+            <span class="preso"><i></i><span class="riga corta"></span></span>
+            <span class="preso"><i></i><span class="riga"></span></span>
+            <span><i></i><span class="riga"></span></span>
+            <span><i></i><span class="riga corta"></span></span>
+            <span><i></i><span class="riga"></span></span>
+            <span><i></i><span class="riga corta"></span></span>
           </div>
         </div>
       </div>
